@@ -1,12 +1,12 @@
 name = "Explore Create"
 author = "TheSkyDude"
-version = "0.0.4"
+version = "0.0.5"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "2a2f804dd966f6c860cf706cb970af08310a1b83f5320216f79fada884992c8e"
+hash = "04f9249730b276d20fa2fa039e3faa71eeede545fa761162806cfcbe16f63e85"
 
 [versions]
 minecraft = "1.21.1"

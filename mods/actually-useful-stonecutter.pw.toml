@@ -1,0 +1,13 @@
+name = "Actually Useful Stonecutter"
+filename = "actuallyusefulstonecutter-5.0.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5Bt7CLf1/versions/TicJ0MUF/actuallyusefulstonecutter-5.0.0%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "822866478b0eed55d41f8739d51ec6de3070a7f4abb07e334ffae1885943dcaf5c658a62c1b6167deae22ad2b6ab014bd3d4c7b1de9720932d7fda15227b4805"
+
+[update]
+[update.modrinth]
+mod-id = "5Bt7CLf1"
+version = "TicJ0MUF"
