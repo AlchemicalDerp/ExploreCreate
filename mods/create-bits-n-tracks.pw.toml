@@ -1,6 +1,7 @@
 name = "Create: Bits 'n' Tracks"
 filename = "bits_n_tracks-1.0.3.1-release.jar"
 side = "both"
+pin = true
 
 [download]
 url = "https://cdn.modrinth.com/data/wYkiNwv2/versions/CbqV5KMv/bits_n_tracks-1.0.3.1-release.jar"
